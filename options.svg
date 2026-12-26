@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="478" viewBox="0 0 900 478" role="img" aria-labelledby="title desc">
+<title id="title">Free Throw Streak layout studies</title>
+<desc id="desc">A phone court with a fixed action area, a wide unranked practice view with a right column for the drill, and a full screen result led by the streak.</desc>
+<style>text{font-family:Arial,sans-serif;font-size:14px;fill:#d8ecf7}.h{font-size:19px;font-weight:bold}.act{fill:#061724;font-weight:bold}.sub{fill:#92bcd1;font-size:13px}.num{font-size:38px;font-weight:bold}.rule{stroke:#3d6072;fill:none;stroke-width:1.5}.green{fill:#64ffe2}</style>
+<defs><g id="court">
+<path class="rule" d="M0 70H176M26 155L55 70H121L150 155ZM0 129Q88 238 176 129"/>
+<rect x="63" y="13" width="50" height="32" stroke="#d8ecf7" fill="none" stroke-width="2"/>
+<path d="M74 40H102" stroke="#ffac61" stroke-width="5"/>
+<path d="M38 122A50 50 0 0 1 138 122" class="rule"/>
+<path d="M107 76Q119 81 125 89" stroke="#64ffe2" fill="none" stroke-width="7"/>
+<circle cx="88" cy="114" r="12" fill="#ffa65b"/><path d="M73 160V138Q88 122 103 138V160" fill="#97bbd4"/>
+</g></defs>
+<rect width="900" height="478" fill="#061724"/>
+<text x="28" y="33" class="sub">PG READS   /   FREE THROW STREAK     ·     STRUCTURAL STUDIES     ·     FOR REVIEW</text>
+<path class="rule" d="M28 50H872"/>
+<g transform="translate(28 87)"><text class="h">A   Court first</text>
+<rect class="rule" y="22" width="212" height="316"/>
+<text x="18" y="53">Streak</text><text x="194" y="53" text-anchor="end">Best</text>
+<use href="#court" x="18" y="63"/>
+<text x="106" y="260" text-anchor="middle">Release in green</text>
+<rect class="green" x="18" y="277" width="176" height="43"/><text class="act" x="106" y="303" text-anchor="middle">Shoot</text>
+<text class="sub" y="367">Live · one stable action</text></g>
+<g transform="translate(274 87)"><text class="h">B   Training split</text>
+<rect class="rule" y="22" width="352" height="316"/>
+<text x="18" y="53">Practice</text><path class="rule" d="M210 22V338"/>
+<use href="#court" x="17" y="63"/>
+<rect class="green" x="18" y="277" width="174" height="43"/><text class="act" x="105" y="303" text-anchor="middle">Shoot</text>
+<text x="226" y="53" class="sub">Unranked</text>
+<text x="226" y="102">Target</text><text x="226" y="127" class="green">First shot ▾</text>
+<path class="rule" d="M226 151H336"/>
+<text x="226" y="180">Make 3 in a row</text>
+<circle cx="233" cy="204" r="5" class="green"/><circle cx="253" cy="204" r="5" class="rule"/><circle cx="273" cy="204" r="5" class="rule"/>
+<text class="sub" x="226" y="267">Last release</text><text x="226" y="293">On time</text>
+<text class="sub" y="367">Practice · adjacent feedback on wide screens</text></g>
+<g transform="translate(660 87)"><text class="h">C   Scorebook</text>
+<rect class="rule" y="22" width="212" height="316"/>
+<text x="18" y="53" class="sub">Final streak</text><text x="18" y="103" class="num">8</text>
+<path class="rule" d="M18 123H194"/>
+<text x="18" y="151">Late release</text><text x="18" y="175" class="sub">Release a little earlier.</text>
+<text x="18" y="207" class="sub">Placement pending</text>
+<rect class="green" x="18" y="237" width="176" height="43"/><text class="act" x="106" y="263" text-anchor="middle">Restart</text>
+<text x="18" y="309">Share challenge</text><text x="194" y="309" text-anchor="end">Home</text>
+<text class="sub" y="367">Result · illustrative data</text></g>
+</svg>
